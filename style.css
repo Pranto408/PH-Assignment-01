@@ -1,0 +1,483 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+
+}
+
+img {
+    max-width: 100%;
+}
+
+#nav-sec {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    max-width: 1200px;
+    margin: 3% auto;
+    padding: 0 20px;
+}
+
+
+
+.nav-logo {
+    width: 148;
+    height: 47;
+}
+
+.nav-menu {
+    margin-top: 10px;
+}
+
+#hiro {
+    background-color: #FEEAE9;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 12%;
+    max-width: 1200px;
+    margin: 3% auto;
+    padding: 0 20px;
+    border-radius: 10px;
+    align-items: center;
+    padding: 40px;
+}
+
+
+
+.hiro-content {
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+    gap: 20px;
+    padding: 30px;
+
+
+}
+
+.hiro-content h1 {
+
+    font-size: 56px;
+    font-weight: bold;
+    color: #1F1F1F;
+
+
+}
+
+.hiro-content p {
+    font-family: Inter;
+    font-size: 16px;
+    color: #4E4E4E;
+    line-height: 26px;
+}
+
+.hiro-content h2 {
+    color: #FF136F;
+    font-size: 41px;
+
+}
+
+
+.hiro-btn button {
+    color: #FFFFFF;
+    background-color: #FF136F;
+    padding: 14px 40px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0px 4px 4px 0px #00000025;
+
+
+}
+
+#products {
+
+    max-width: 1200px;
+    margin: 3% auto;
+    padding: 0 20px;
+
+
+}
+
+.cat-head {
+    font-size: 36px;
+    font-weight: bold;
+    color: #1F1F1F;
+    padding-bottom: 25px;
+}
+
+#cat-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.cat-item {
+    display: flex;
+    background-color: #FF9C35;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 26px;
+    padding: 20px;
+    border-radius: 10px;
+    justify-content: space-between;
+    gap: 100px;
+
+
+
+
+}
+
+
+.cat-item2 {
+    background-color: #FF136F;
+
+}
+
+.cat-item3 {
+    background-color: #3F07F8;
+
+}
+
+/* shoes section  */
+
+.shoes {
+
+    margin: 8% 0%;
+}
+
+.shoes-head {
+    font-size: 36px;
+    font-weight: bold;
+    color: #1F1F1F;
+}
+
+.shoes-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 4% 0%;
+    align-items: stretch;
+    flex-wrap: wrap;
+
+}
+
+.shoes-item-pro img {
+    height: 200px;
+    object-fit: contain;
+}
+
+
+.shoes-item-pro {
+    border: 2px solid #929292;
+    text-align: center;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    border-radius: 20px;
+    box-shadow: 0px 6px 20px 1px #92929225;
+    flex: 1;
+
+
+}
+
+.shoes-item-pro h4 {
+    font-size: 24px;
+    color: #1F1F1F;
+}
+
+.shoes-item-pro p {
+    font-size: 16px;
+    color: #4E4E4E;
+    line-height: 26px;
+    font-family: Inter;
+
+}
+
+.shoes-item-pro h5 {
+    font-size: 24px;
+    color: #000000;
+}
+
+.shoes-btn button {
+    color: #FFFFFF;
+    background-color: #000000;
+    font-family: Inter;
+    padding: 14px 40px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0px 4px 4px 0px #00000025;
+}
+
+#news {
+    background-color: #FF589B35;
+    padding: 146px 246px;
+    text-align: center;
+    gap: 4px;
+}
+
+#news h2 {
+    font-size: 30px;
+}
+
+#news p {
+    padding-bottom: 16px;
+    font-size: 16px;
+    color: #707070;
+}
+
+
+.email-form {
+
+    display: flex;
+    overflow: hidden;
+    border-radius: 8px;
+
+}
+
+.email-input {
+
+    flex-grow: 1;
+    padding: 15px 20px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+
+.email-input::placeholder {
+
+    color: #aaaaaa;
+}
+
+.send-button {
+
+    background-color: #ff3399;
+    color: white;
+    font-size: 16px;
+    padding: 15px 55px;
+    border: none;
+    cursor: pointer;
+
+}
+
+
+@media screen and (min-width: 993px) and (max-width: 1200px) {
+
+
+    #nav-sec {
+
+        margin: 30px;
+    }
+
+    #hiro {
+        margin: 20px 50px;
+
+    }
+
+    .hiro-content h1 {
+        font-size: 40px;
+    }
+
+    .hiro-content p {
+        font-size: smaller;
+    }
+
+    .cat-item {
+        gap: 30px;
+        margin: 0 30px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 641px) and (max-width: 992px) {
+    #nav-sec {
+        margin: 20px;
+    }
+
+    #hiro {
+        margin: 20px 50px;
+        flex-wrap: wrap;
+
+    }
+
+    .hiro-content h1 {
+        font-size: 30px;
+    }
+
+    .hiro-content p {
+        font-size: smaller;
+    }
+
+    #cat-img {
+        flex-direction: column;
+        /* flex-wrap: wrap;  */
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .cat-item {
+        width: 100%;
+    }
+
+    .shoes-item {
+        flex-direction: column;
+    }
+
+    #news {
+
+        padding: 70px 170px;
+
+    }
+
+
+    .email-input {
+
+        padding: 7px 11px;
+        font-size: 10px;
+
+    }
+
+
+
+    .send-button {
+
+        font-size: 10px;
+        padding: 15px 20px;
+    }
+
+    #news h2 {
+        font-size: 15px;
+    }
+
+    #news p {
+        padding-bottom: 18px;
+        font-size: 13px;
+        color: #707070;
+    }
+
+}
+
+@media screen and (max-width: 640px) {
+    #nav-sec {
+        margin: 20px;
+    }
+
+    .nav-logo {
+        width: 85px;
+        height: 30px;
+    }
+
+    .nav-menu img{
+    width: 30px;
+    height: 30px;
+       
+    }
+
+
+    #hiro {
+        margin: 20px 25px;
+        flex-wrap: wrap;
+        padding: 0px;
+
+    }
+
+    .hiro-content h1 {
+        font-size: 25px;
+    }
+
+    .hiro-content p {
+        font-size: 12px;
+        line-height: 20px;
+        text-align: justify;
+
+    }
+    .hiro-content h2{
+        font-size: 25px;
+    }
+
+    .hiro-btn button {
+
+    padding: 7px 20px;
+    border-radius: 4px;
+    font-size: 12px;
+
+
+
+}
+
+
+    #cat-img {
+        flex-direction: column;
+        /* flex-wrap: wrap;  */
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .cat-item {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .shoes-item {
+        flex-direction: column;
+    }
+
+    #news {
+
+        padding: 25px 70px;
+
+    }
+
+
+    .email-input {
+
+        padding: 1px 1px;
+        font-size: 8px;
+
+    }
+
+
+
+    .send-button {
+
+        font-size: 10px;
+        padding: 5px 5px;
+
+    }
+
+    #news h2 {
+        font-size: 12px;
+    }
+
+    #news p {
+        padding-bottom: 12px;
+        font-size: 8px;
+        color: #707070;
+    }
+    .email-form {
+
+    border-radius: 3px;
+
+}
+
+}
+
